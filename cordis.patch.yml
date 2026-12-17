@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-migration-guard
+      name: "dsh-migration-guard"
